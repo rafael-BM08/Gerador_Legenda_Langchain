@@ -1,0 +1,86 @@
+📸 MeloLegendas — Gerador de Legendas para Instagram com IA
+
+💬 Exemplo de uso
+
+Bem-vindo ao MeloLegendas 📸
+
+Características da foto: foto com amigos na beira do mar, guarda-sol colorido, areia branca e mar azul
+
+✨ OPÇÃO 1 — Descontraída
+Aquele dia em que o mar chamou e a gente foi! 🌊☀️
+#praia #amigos #verão #viagem #beach #sol #mar #saudade
+
+🔥 OPÇÃO 2 — Inspiradora
+Momentos assim valem mais que qualquer coisa. Guarde as memórias! 💛
+#viagem #friends #lifestyle #felicidade #momentos #praiaboa
+
+💡 OPÇÃO 3 — Poética
+Entre risos e ondas, o tempo parou. 🌅
+#fotografia #natureza #praias #vidaboa #viajar #paraíso
+
+🚀 Funcionalidades
+
+Gera 3 opções de legenda com estilos diferentes por foto
+Cada opção vem com hashtags relevantes e variadas
+Mantém histórico da conversa para refinamentos
+Interface simples e direta no terminal
+Powered by LLaMA 3.3 70B via Groq
+
+📦 Instalação
+1. Clone o repositório:
+bashgit clone https://github.com/seu-usuario/melo-legendas.git
+cd melo-legendas
+2. Crie e ative um ambiente virtual:
+bashpython -m venv venv
+
+# Windows
+venv\Scripts\activate
+
+# Mac/Linux
+source venv/bin/activate
+3. Instale as dependências:
+bashpip install -r requirements.txt
+4. Configure sua chave de API:
+Crie um arquivo .env na raiz do projeto:
+GROQ_API_KEY=sua_chave_aqui
+
+⚠️ Nunca suba sua API key diretamente no código! Use sempre o .env.
+
+
+▶️ Como Usar
+bashpython main.py
+Descreva a sua foto quando solicitado e receba 3 opções de legenda na hora. Digite x para sair.
+
+📁 Estrutura do Projeto
+melo-legendas/
+│
+├── main.py            # Código principal
+├── requirements.txt   # Dependências
+├── .env               # Chave de API (não versionar!)
+├── .gitignore         # Ignorar .env e outros
+└── README.md          # Documentação
+
+📄 requirements.txt
+langchain==0.3.0
+langchain-groq==0.2.0
+langchain-community==0.3.0
+python-dotenv
+
+🤖 Como funciona
+Usuário descreve a foto
+        ↓
+LangChain monta o prompt com histórico
+        ↓
+Groq API envia para o LLaMA 3.3 70B
+        ↓
+IA gera 3 legendas com estilos diferentes
+        ↓
+Usuário escolhe a melhor e cola no Instagram!
+
+Aprendizados do Projeto
+
+Integração com LLMs via LangChain + Groq
+Uso de ChatPromptTemplate com system prompt detalhado
+Controle do formato de saída via prompt engineering
+Boas práticas de segurança com variáveis de ambiente
+Criação e uso de ambientes virtuais Python
